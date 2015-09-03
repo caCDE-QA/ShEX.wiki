@@ -8,8 +8,8 @@ https://github.com/caCDE-QA/ShEX/tree/master/fhir-shapes-separated
 
 http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 
-== SequencingLab ==
-
+### SequencingLab
+```xml
 <SequencingLab> {
     <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/profile#SequencingLab>)?,
     <http://fhir.org/profile#GeneticsLaboratory> @<Organization> %{GenX organization = %},
@@ -147,3 +147,5 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/Resource#language> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX language/@value %},
     <http://fhir.org/Resource#implicitRules> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX implicitRules/@value %}
 }
+
+```
