@@ -18,14 +18,15 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/profile#ReferenceSeq> <http://www.w3.org/2001/XMLSchema#string>? %{GenX referenceSeq/@value %},
     <http://fhir.org/profile#ObservedSeq> <http://www.w3.org/2001/XMLSchema#string> %{GenX observedSeq/@value %},
     <http://fhir.org/profile#CIGAR> <http://www.w3.org/2001/XMLSchema#string>? %{GenX CIGAR/@value %},
-    <http://fhir.org/profile#Source> @<Source>? %{GenX source = %},
+    <http://fhir.org/profile#Source> @<Source> %{GenX source = %},
     <http://fhir.org/profile#Chromosome> <http://www.w3.org/2001/XMLSchema#string> %{GenX chromosome/@value %},
     <http://fhir.org/profile#StartPosition> <http://www.w3.org/2001/XMLSchema#integer> %{GenX startPosition/@value %},
     <http://fhir.org/profile#EndPosition> <http://www.w3.org/2001/XMLSchema#integer> %{GenX endPosition/@value %},  
     <http://fhir.org/profile#Species> @<CodeableConcept> %{GenX species = %},
-    <http://fhir.org/profile#PatientID> @<Patient> %{GenX patietId = %},
+    <http://fhir.org/profile#PatientID> @<Patient> %{GenX patientId = %},
   
 }
+
 <SequencingLab> {
     <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/profile#SequencingLab>)?,
     <http://fhir.org/profile#GeneticsLaboratory> @<Organization> %{GenX organization = %},
