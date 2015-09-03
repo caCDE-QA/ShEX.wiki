@@ -24,6 +24,7 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 
 * the ShEx schema contains semantic action for GenX. will need to explain what it would be used for.
 
+* While we have a library of FHIR ShEx schema in plain text files, is there a mechanism that we can build a repository for them? would a RDF-based representation be a solution so that we can use a RDF triple store? any suggestions?
 
 ### Sequence
 ```xml
