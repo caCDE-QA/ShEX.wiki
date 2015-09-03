@@ -16,11 +16,11 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 
 * it turns out that the existing ShEx schema for each core resource is very useful for modeling FHIR profiles as they can be reused. One issue is that there are some common shapes in each resource. Is there a way to filter them out automatically?
 
-** for the profile Sequence, the core resources Quality, Code, CodeableConcept and Patient are reused; the profile SequenceLab is referenced.
+    * for the profile Sequence, the core resources Quality, Code, CodeableConcept and Patient are reused; the profile SequenceLab is referenced.
 
-** for the profile SequenceLab, the core resources Organization and Uri are reused.
+    * for the profile SequenceLab, the core resources Organization and Uri are reused.
 
-** for the profile GeneticObservation, the core resources Condition, CodeableConcept, Patient, Specimen are reused; the profile Sequence is referenced.
+    * for the profile GeneticObservation, the core resources Condition, CodeableConcept, Patient, Specimen are reused; the profile Sequence is referenced.
 
 * the ShEx schema contains semantic action for GenX. will need to explain what it would be used for.
 
