@@ -391,15 +391,35 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/Reference#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %}
 }
 
-<Quantity> {
-    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Quantity>)?,
-    <http://fhir.org/Quantity#code> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX code/@value %},
-    <http://fhir.org/Quantity#comparator> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX comparator/@value %},
-    <http://fhir.org/Quantity#extension> @<Extension> %{GenX extension = %},
-    <http://fhir.org/Quantity#system> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX system/@value %},
-    <http://fhir.org/Quantity#value> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX value/@value %},
-    <http://fhir.org/Quantity#units> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX units/@value %},
-    <http://fhir.org/Quantity#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %}
+<Patient> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Patient>)?,
+    <http://fhir.org/Patient#maritalStatus> @<CodeableConcept> %{GenX maritalStatus = %},
+    <http://fhir.org/Patient#telecom> @<ContactPoint> %{GenX telecom = %},
+    <http://fhir.org/Patient#communication> @<Patient.communication> %{GenX communication = %},
+    <http://fhir.org/Patient#birthDate> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX birthDate/@value %},
+    <http://fhir.org/Patient#meta> @<Meta> %{GenX meta = %},
+    <http://fhir.org/Patient#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %},
+    <http://fhir.org/Patient#managingOrganization> @<Reference> %{GenX managingOrganization = %},
+    <http://fhir.org/Patient#modifierExtension> @<Extension> %{GenX modifierExtension = %},
+    <http://fhir.org/Patient#multipleBirthInteger> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX multipleBirthInteger/@value %},
+    <http://fhir.org/Patient#name> @<HumanName> %{GenX name = %},
+    <http://fhir.org/Patient#contained> @<Resource> %{GenX contained = %},
+    <http://fhir.org/Patient#animal> @<Patient.animal> %{GenX animal = %},
+    <http://fhir.org/Patient#photo> @<Attachment> %{GenX photo = %},
+    <http://fhir.org/Patient#deceasedDatetime> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX deceasedDatetime/@value %},
+    <http://fhir.org/Patient#multipleBirthBoolean> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX multipleBirthBoolean/@value %},
+    <http://fhir.org/Patient#link> @<Patient.link> %{GenX link = %},
+    <http://fhir.org/Patient#address> @<Address> %{GenX address = %},
+    <http://fhir.org/Patient#active> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX active/@value %},
+    <http://fhir.org/Patient#implicitRules> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX implicitRules/@value %},
+    <http://fhir.org/Patient#careProvider> @<Reference> %{GenX careProvider = %},
+    <http://fhir.org/Patient#language> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX language/@value %},
+    <http://fhir.org/Patient#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/Patient#gender> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX gender/@value %},
+    <http://fhir.org/Patient#deceasedBoolean> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX deceasedBoolean/@value %},
+    <http://fhir.org/Patient#contact> @<Patient.contact> %{GenX contact = %},
+    <http://fhir.org/Patient#text> @<Narrative> %{GenX text = %},
+    <http://fhir.org/Patient#identifier> @<Identifier> %{GenX identifier = %}
 }
 
 <Period> {
@@ -432,6 +452,29 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/CodeableConcept#coding> @<Coding> %{GenX coding = %},
     <http://fhir.org/CodeableConcept#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %},
     <http://fhir.org/CodeableConcept#extension> @<Extension> %{GenX extension = %}
+}
+
+<ContactPoint> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#ContactPoint>)?,
+    <http://fhir.org/ContactPoint#use> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX use/@value %},
+    <http://fhir.org/ContactPoint#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/ContactPoint#system> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX system/@value %},
+    <http://fhir.org/ContactPoint#value> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX value/@value %},
+    <http://fhir.org/ContactPoint#period> @<Period> %{GenX period = %},
+    <http://fhir.org/ContactPoint#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %}
+}
+
+<HumanName> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#HumanName>)?,
+    <http://fhir.org/HumanName#given> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX given/@value %},
+    <http://fhir.org/HumanName#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/HumanName#family> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX family/@value %},
+    <http://fhir.org/HumanName#text> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX text/@value %},
+    <http://fhir.org/HumanName#use> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX use/@value %},
+    <http://fhir.org/HumanName#period> @<Period> %{GenX period = %},
+    <http://fhir.org/HumanName#prefix> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX prefix/@value %},
+    <http://fhir.org/HumanName#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %},
+    <http://fhir.org/HumanName#suffix> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX suffix/@value %}
 }
 
 <Coding> {
@@ -468,6 +511,34 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/Meta#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %}
 }
 
+<Attachment> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Attachment>)?,
+    <http://fhir.org/Attachment#contentType> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX contentType/@value %},
+    <http://fhir.org/Attachment#language> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX language/@value %},
+    <http://fhir.org/Attachment#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/Attachment#title> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX title/@value %},
+    <http://fhir.org/Attachment#url> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX url/@value %},
+    <http://fhir.org/Attachment#creation> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX creation/@value %},
+    <http://fhir.org/Attachment#hash> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX hash/@value %},
+    <http://fhir.org/Attachment#data> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX data/@value %},
+    <http://fhir.org/Attachment#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %},
+    <http://fhir.org/Attachment#size> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX size/@value %}
+}
+
+<Address> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Address>)?,
+    <http://fhir.org/Address#city> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX city/@value %},
+    <http://fhir.org/Address#use> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX use/@value %},
+    <http://fhir.org/Address#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/Address#country> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX country/@value %},
+    <http://fhir.org/Address#period> @<Period> %{GenX period = %},
+    <http://fhir.org/Address#state> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX state/@value %},
+    <http://fhir.org/Address#text> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX text/@value %},
+    <http://fhir.org/Address#postalCode> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX postalCode/@value %},
+    <http://fhir.org/Address#line> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX line/@value %},
+    <http://fhir.org/Address#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %}
+}
+
 <Resource> {
     <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Resource>)?,
     <http://fhir.org/Resource#meta> @<Meta> %{GenX meta = %},
@@ -475,6 +546,50 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/Resource#language> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX language/@value %},
     <http://fhir.org/Resource#implicitRules> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX implicitRules/@value %}
 }
+
+
+
+<Specimen> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Specimen>)?,
+    <http://fhir.org/Specimen#parent> @<Reference> %{GenX parent = %},
+    <http://fhir.org/Specimen#modifierExtension> @<Extension> %{GenX modifierExtension = %},
+    <http://fhir.org/Specimen#container> @<Specimen.container> %{GenX container = %},
+    <http://fhir.org/Specimen#accessionIdentifier> @<Identifier> %{GenX accessionIdentifier = %},
+    <http://fhir.org/Specimen#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/Specimen#text> @<Narrative> %{GenX text = %},
+    <http://fhir.org/Specimen#receivedTime> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX receivedTime/@value %},
+    <http://fhir.org/Specimen#subject> @<Reference> %{GenX subject = %},
+    <http://fhir.org/Specimen#collection> @<Specimen.collection> %{GenX collection = %},
+    <http://fhir.org/Specimen#language> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX language/@value %},
+    <http://fhir.org/Specimen#contained> @<Resource> %{GenX contained = %},
+    <http://fhir.org/Specimen#meta> @<Meta> %{GenX meta = %},
+    <http://fhir.org/Specimen#treatment> @<Specimen.treatment> %{GenX treatment = %},
+    <http://fhir.org/Specimen#identifier> @<Identifier> %{GenX identifier = %},
+    <http://fhir.org/Specimen#type> @<CodeableConcept> %{GenX type = %},
+    <http://fhir.org/Specimen#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %},
+    <http://fhir.org/Specimen#implicitRules> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX implicitRules/@value %}
+}
+
+<Narrative> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Narrative>)?,
+    <http://fhir.org/Narrative#status> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX status/@value %},
+    <http://fhir.org/Narrative#div> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX div/@value %},
+    <http://fhir.org/Narrative#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %},
+    <http://fhir.org/Narrative#extension> @<Extension> %{GenX extension = %}
+}
+
+
+<Quantity> {
+    <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Quantity>)?,
+    <http://fhir.org/Quantity#code> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX code/@value %},
+    <http://fhir.org/Quantity#comparator> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX comparator/@value %},
+    <http://fhir.org/Quantity#extension> @<Extension> %{GenX extension = %},
+    <http://fhir.org/Quantity#system> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX system/@value %},
+    <http://fhir.org/Quantity#value> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX value/@value %},
+    <http://fhir.org/Quantity#units> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX units/@value %},
+    <http://fhir.org/Quantity#id> <http://www.w3.org/2013/ShEx/ns#Literal> %{GenX id/@value %}
+}
+
 
 <Range> {
     <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> (<http://fhir.org/#Range>)?,
@@ -521,6 +636,4 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     <http://fhir.org/Condition#dueTo> @<Condition.dueTo> %{GenX dueTo = %},
     <http://fhir.org/Condition#identifier> @<Identifier> %{GenX identifier = %}
 }
-
-
 ```
