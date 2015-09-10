@@ -6,7 +6,14 @@ https://github.com/caCDE-QA/ShEX/tree/master/fhir-shapes-separated
 
 ## FHIR profile in genomics
 
-http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
+* https://github.com/caCDE-QA/ShEX/wiki/Sequence-Profile
+
+* https://github.com/caCDE-QA/ShEX/wiki/SequencingLab-Profile
+
+* https://github.com/caCDE-QA/ShEX/wiki/GeneticObservation-Profile
+
+* Reference: http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
+
 
 ### Modeling Discussions
 
