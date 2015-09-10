@@ -26,6 +26,8 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 
 * While we have a library of FHIR ShEx schema in plain text files, is there a mechanism that we can build a repository for them? would a RDF-based representation be a solution so that we can use a RDF triple store? any suggestions?
 
+* is there a mechanism to populate instances in rdf based on the ShEx schema?
+
 ### Sequence
 ```xml
 <Sequence> {
