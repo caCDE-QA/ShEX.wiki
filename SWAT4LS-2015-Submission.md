@@ -43,13 +43,19 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 
     * for the profile GeneticObservation, the core resources Condition, CodeableConcept, Patient, Specimen are reused; the profile Sequence is referenced.
 
-    * **This highlights a requirement for ShEx to have a #include mechanism**
+    * **This highlights a requirement for ShEx to have a #include mechanism**; suggest Eric to add this to the formal ShEx requirement document.
 
 * the ShEx schema contains semantic action for GenX. will need to explain what it would be used for.
 
+    * this is a feature to indicate the potential but not implemented yet.
+
 * While we have a library of FHIR ShEx schema in plain text files, is there a mechanism that we can build a repository for them? would a RDF-based representation be a solution so that we can use a RDF triple store? any suggestions?
 
+    * RDF triple store is an option and json/json-ld may be another option; need some examples to test this out.
+
 * is there a mechanism to populate instances in rdf based on the ShEx schema?
+
+    * can be done by buidling some user interface.
 
 ### Sequence
 ```xml
