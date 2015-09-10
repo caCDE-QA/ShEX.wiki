@@ -11,12 +11,12 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 ### Modeling Discussions
 
 * is there a way to capture the metadata about the attributes (e.g., altLabel, or description or textual definition)?
-
-    * <S> {
+```xml
+    *  <S> {
             :foo (1 2 3) ; rdfs:label "foo" ; skos:definition "a foo should have a value of 1, 2 or 3",
             :bar . ; rdfs:label "bar"
            }
-
+     
     * www.w3.org/2005/01/yacker/uploads/ShEx3?markup=html&lang=perl&text=<S>+{%0D%0A++%3Afoo+(1+2+3)+%3B+rdfs%3Alabel+"foo"+%3B+skos%3Adefinition+"a+foo+should+have+a+value+of+1%2C+2+or+3"%2C%0D%0A++%3Abar+.+%3B+rdfs%3Alabel+"bar"%0D%0A}&action=validate+text
     
     * https://github.com/hsolbrig/shexypy/blob/master/static/xml/1dotAnnot3.xml
@@ -30,7 +30,7 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     * [9/10/15 9:20:25 AM] Harold Solbrig: https://github.com/hsolbrig/shexypy
 
     * [9/10/15 9:21:11 AM] Harold Solbrig: https://github.com/shexSpec/grammar/blob/master/shExDoc.g4
-
+```
 * I use <http://fhir.org/profile#> as the prefix to define the URIs for each attribute in profile. is there a standard URI or conventions?
 
 * it turns out that the existing ShEx schema for each core resource is very useful for modeling FHIR profiles as they can be reused. One issue is that there are some common shapes in each resource. Is there a way to filter them out automatically?
