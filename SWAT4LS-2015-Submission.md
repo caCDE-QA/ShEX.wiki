@@ -33,6 +33,8 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
 ```
 * I use <http://fhir.org/profile#> as the prefix to define the URIs for each attribute in profile. is there a standard URI or conventions?
 
+    * FHIR may have some policy about the conventions of URIs in modeling profiles.
+
 * it turns out that the existing ShEx schema for each core resource is very useful for modeling FHIR profiles as they can be reused. One issue is that there are some common shapes in each resource. Is there a way to filter them out automatically?
 
     * for the profile Sequence, the core resources Quality, Code, CodeableConcept and Patient are reused; the profile SequenceLab is referenced.
@@ -40,6 +42,8 @@ http://jamia.oxfordjournals.org/content/early/2015/07/21/jamia.ocv045.long
     * for the profile SequenceLab, the core resources Organization and Uri are reused.
 
     * for the profile GeneticObservation, the core resources Condition, CodeableConcept, Patient, Specimen are reused; the profile Sequence is referenced.
+
+    * **This highlights a requirement for ShEx to have a #include mechanism**
 
 * the ShEx schema contains semantic action for GenX. will need to explain what it would be used for.
 
