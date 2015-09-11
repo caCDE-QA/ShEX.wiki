@@ -1,4 +1,4 @@
-#Modeling HL7 FHIR Profiles Using RDF Shapes Expression Language
+#Modeling HL7 FHIR Profiles Using RDF Shape Expressions Language
 
 ## FHIR core models
 
@@ -64,3 +64,4 @@ https://github.com/caCDE-QA/ShEX/tree/master/fhir-shapes-separated
 
     * can be done by buidling some user interface.
 
+* https://github.com/w3c/hcls-fhir-rdf/blob/master/generic/Makefile#L23  captures the dependencies for the generation of shex from fhir resources
