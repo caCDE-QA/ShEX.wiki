@@ -2,6 +2,11 @@
 * /fhir/validata 
 * https://raw.githubusercontent.com/w3c/hcls-fhir-rdf/master/data/definitions.shex
 
+### FHIR Data - HAPI 
+* Demonstration Project: http://fhirtest.uhn.ca/
+* GitHub source code: https://github.com/jamesagnew/hapi-fhir
+* Documentation http://jamesagnew.github.io/hapi-fhir/
+
 ### Notes
 * Validata features
   * User friendly interface with good illustration of validation results
