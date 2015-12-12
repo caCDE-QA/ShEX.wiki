@@ -1,3 +1,7 @@
+### FHIR Validata
+* /fhir/validata 
+* https://raw.githubusercontent.com/w3c/hcls-fhir-rdf/master/data/definitions.shex
+
 ### Notes
 * Validata features
   * User friendly interface with good illustration of validation results
@@ -5,9 +9,6 @@
   * using an old version of ShEx validator with limited features
 * Implementations
   * http://shextool.eu/
-  * /fhir/validata
-
-
 
 ### Useful Links
 * https://github.com/HW-SWeL
